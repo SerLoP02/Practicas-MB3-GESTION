@@ -1,0 +1,8 @@
+.venv
+.env
+**/database.ini
+**/__pycache__
+
+definitivo/documentos
+definitivo/embeddings_guardados_todos
+definitivo/schemas
