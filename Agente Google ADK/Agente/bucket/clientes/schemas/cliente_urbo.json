@@ -1,0 +1,50 @@
+{
+    "tables": [
+        {
+            "name": "...",
+            "description": "...",
+            "type": "vectorial",
+            "comment_": "Borra esta linea. El type: vectorial es para las tablas del RAG"
+        },
+        {
+            "name": "...",
+            "description": "...",
+            "columns": [
+                {
+                    "name": "...",
+                    "type": "...",
+                    "description": "..."
+                }
+            ],
+            "primary_key": [
+                "...",
+                "..."
+            ],
+            "temporal_granularity": "...",
+            "semantic_maps": {}
+        },
+        {
+            "name": "...",
+            "description": "...",
+            "columns": [
+                {
+                    "name": "...",
+                    "type": "...",
+                    "description": "..."
+                }
+            ],
+            "primary_key": [
+                "...",
+                "..."
+            ],
+            "temporal_granularity": "...",
+            "semantic_maps": {
+                "punto_turistico": "...",
+                "time_month": "..."
+            }
+        }
+    ],
+    "extra_rules": [
+        "Utilizar siempre los nombres de las tablas y columnas tal como se indican en esta descripción para formular las consultas SQL. No inventar nombres de tablas o columnas que no existan en esta descripción."
+    ]
+}

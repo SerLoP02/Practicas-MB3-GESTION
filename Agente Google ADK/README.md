@@ -1,0 +1,1 @@
+Esta carpeta contiene mi investigación sobre el framework agéntico Google ADK para una posible migración del agente original (construido con Google GenAI SDK)

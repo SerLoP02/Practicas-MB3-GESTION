@@ -1,0 +1,11 @@
+.env
+
+**/__pycache__
+**/.adk
+
+**/__blobstorage__
+**/__queuestorage__
+**/__azurite_db*.json
+
+/infra/local.settings.json
+/infra/AzuriteConfig
