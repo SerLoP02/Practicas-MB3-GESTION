@@ -1,0 +1,6 @@
+**/token files/*
+**/credentials.json
+**/client_secret.json
+
+/Envio Correos/attachments/*
+/Lectura Correos/token.json
